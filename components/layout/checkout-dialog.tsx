@@ -67,7 +67,9 @@ export function CheckoutDialog() {
             <DialogTitle className="font-display text-2xl font-bold leading-normal tracking-normal">
               Buy Credits
             </DialogTitle>
-            <DialogDescription>10 Credits = 1 Image</DialogDescription>
+            <DialogDescription className="text-center">
+              10 Credits = 1 Image
+            </DialogDescription>
           </DialogHeader>
 
           <Separator />
@@ -101,7 +103,9 @@ export function CheckoutDialog() {
           <DrawerTitle className="font-display text-2xl font-bold leading-normal tracking-normal">
             Buy Credits
           </DrawerTitle>
-          <DrawerDescription>10 Credits = 1 Image</DrawerDescription>
+          <DrawerDescription className="text-center">
+            10 Credits = 1 Image
+          </DrawerDescription>
         </DrawerHeader>
 
         <Separator />
